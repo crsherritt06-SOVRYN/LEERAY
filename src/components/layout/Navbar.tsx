@@ -8,7 +8,7 @@ export const Navbar = ({ onContactClick }: NavbarProps) => (
   <header className="sticky top-0 z-50 bg-white border-b border-slate-200/50">
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-auto py-4 flex items-center justify-between">
       <div className="flex items-center gap-3">
-        <img src="/logo.png" alt="Texbest Pest Control" className="h-[168px]" />
+        <img src="/texbest-logo.png" alt="Texbest Pest Control" className="h-12 md:h-[72px] w-auto" />
       </div>
 
       <Button

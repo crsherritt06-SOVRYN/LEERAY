@@ -4,7 +4,7 @@ export const Footer = () => (
       <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-20">
         <div className="col-span-1 md:col-span-2">
           <div className="flex items-center gap-3 mb-6">
-            <img src="/logo.png" alt="Texbest Pest Control" className="h-48" />
+            <img src="/texbest-logo.png" alt="Texbest Pest Control" className="h-16 md:h-20 w-auto" />
           </div>
           <p className="text-lg text-slate-600 leading-relaxed mb-8 max-w-md">
             Protecting local homes and families for over a decade. We provide modern, scientific pest management solutions that are safe for your family and devastating to pests.
